@@ -24,6 +24,7 @@
 	},
 	"Description": "Event annotations for imagery task (avanzar, derecha, izquierda, retroceder).",
 	"StimulusPresentation": {
+		"SoftwareName": "OpenViBE 3.5.0 / Python 3.11.4 (Pygame 2.5.2) / Smarting / Lab Streaming Layer",
 		"StimulusType": "visual + auditory cue",
 		"StimulusModalities": [
 			"visual",

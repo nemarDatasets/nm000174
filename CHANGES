@@ -1,3 +1,8 @@
+1.1.0 2026-12-19
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit ffc83b78): Fixes the 1e6x microvolt-to-volt unit scaling mismatch present in v1.0.4 using only existing sourcedata (no new source files added; license unchanged) and stores all EEG signals losslessly as IEEE-754 float32 BrainVision without 1-second EDF/BDF record padding.
+  - Archived prior v1.0.4 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.0.4/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
+
 1.0.4 2026-10-16
   - sourcedata: added 30 paths <file-id>/file_downloaded (no extension), the names under which
     moabb.datasets.AguileraRodriguez2025 caches the Mendeley Data downloads (dataset 57g8z63tmy). Each points
