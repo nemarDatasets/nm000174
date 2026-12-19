@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Imagined Speech EEG dataset comparing paradigm designs (Aguilera-Rodriguez et al. 2025)",
-  "description": "An EEG dataset of imagined speech recorded from 15 healthy participants to compare traditional cue-based and gamified (Pac-Man maze) paradigm designs for brain-computer interface applications. It comprises 1,800 trials of four Spanish directional commands (avanzar, retroceder, derecha, izquierda), recorded with a 24-channel system at 500 Hz. This BIDS derivative, provided through MOABB, supports evaluation of how paradigm design affects imagined speech decoding.",
-  "methods_description": "EEG was acquired from 15 healthy participants (ages 18-27) with a 24-channel mBrainTrain Smarting system at 500 Hz, FCz reference and Fpz ground. The traditional paradigm used visual and auditory cues (5 beeps at 1.4 s rhythm) followed by 7 imagined speech repetitions, of which the last 3 were kept. The gamified paradigm used a Pac-Man maze interface with 1.4 s periods for movement decision, imagined speech, and vocalized speech. Each participant completed 120 trials per session (30 per class).",
+  "description": "An EEG dataset of imagined speech from 15 healthy participants comparing a traditional cue-based paradigm with a gamified Pac-Man maze paradigm for brain-computer interface applications. It comprises 1,800 trials across four Spanish directional commands (avanzar, retroceder, derecha, izquierda), recorded at 500 Hz from 24 electrodes. This BIDS derivative, distributed through MOABB, supports evaluating how paradigm design affects imagined speech decoding performance.",
+  "methods_description": "EEG was recorded from 15 healthy participants (ages 18-27) with a 24-channel mBrainTrain Smarting system at 500 Hz, using FCz as reference and Fpz as ground. The traditional paradigm used visual and auditory cues (5 beeps at a 1.4 s rhythm) followed by 7 imagined speech repetitions, of which the last 3 were extracted for analysis. The gamified paradigm used a Pac-Man maze interface with 1.4 s periods for movement decision, imagined speech, and vocalized speech. Each participant completed 2 sessions of 120 trials (30 per class).",
   "license": "CC-BY-NC-ND-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,9 +23,7 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "imagined speech"
@@ -37,9 +35,7 @@
       "term": "gamified paradigm"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "MOABB"
     }
   ],
   "related_identifiers": [
@@ -65,7 +61,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.52 GB (91 files)"
+    "2.33 GB (151 files)"
   ],
   "formats": [
     ".edf",
@@ -79,5 +75,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "4f259fb12cbd1336890aeda5d570d275441318088607557e1b8d0f17b3a46223"
+  "source_hash": "2f52536c3f49fa23a8c4a30b0f186fc7e257f30db08e7e6345f6f31476c0222b"
 }
